@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Restaurant Luxury</title>
+</head>
+<body>
+    <header>
+        <h2>Luxury Grande</h2>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <h1>Gustul Perfectiunii</h1>
+            <button class="btn-rezerva">Rezerva o masa</button>
+        </div>
+        <section id="meniuri">
+            <div class="meniu-grid">
+                <article class="Paste-card">
+                    <img src="paste.jpg" alt="Paste">
+                    <div class="card-info">
+                        <h3>Paste Delicioase</h3>
+                        <p>O varietate de paste proaspete, preparate cu sosuri autentice si ingrediente de calitate.</p>
+                        <span class="pret-paste">45 RON</span>
+                    </div>
+                </article>
+                <article class="Desert-card">
+                    <img src="desert.jpg" alt="Desert">
+                    <div class="card-info">
+                        <h3>Deserturi Rafinate</h3>
+                        <p>Rasfatati-va cu deserturile noastre fine, perfecte pentru a incheia o masa memorabila.</p>
+                        <span class="pret-desert">35 RON</span>
+                    </div>
+                </article>
+                <article class="Bauturi-card">
+                    <img src="bauturi.jpg" alt="Bauturi">
+                    <div class="card-info">
+                        <h3>Bauturi Selecte</h3>
+                        <p>O selectie de vinuri si cocktailuri atent alese pentru a completa experienta culinara.</p>
+                        <span class="pret-bauturi">15 RON</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="rezervari">
+            <h2>Rezerva o masa!</h2>
+            <form class="booking-form">
+                <div class="form-group">
+                    <label for="nume">Nume Complet</label>
+                    <input type="text" id="nume" placeholder="Ex: Andrei Constantin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="persoane">Numar de persoane</label>
+                    <select id="persoane">
+                        <option value="1"> 1 persoana</option>
+                        <option value="2"> 2 persoane</option>
+                        <option value="3"> 3 persoane</option>
+                        <option value="4"> 4 persoane</option>
+                        <option value="5+"> Grup mare (5+ persoane)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit">Trimite Rezervarea</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Adresa: Strada Aurel Vlaicu nr. 45, Bucuresti</p>
+        <p>Program: Luni - Duminica, 10:00 - 22:00</p>
+    </footer>
+</body>
+</html>

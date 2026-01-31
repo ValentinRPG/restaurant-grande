@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: #d4af37;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding: 1rem 3%;
+}
+header h2{
+    cursor: pointer;
+    transition: 0.5s;
+}
+header h2:hover{
+    color: white;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.5s;
+}
+nav ul li a:hover{
+    color: #d4af37; 
+}
+
+.hero-section{
+    text-align: center;
+    padding: 100px 20px;
+    align-items: center;
+    justify-content: center;
+    background-image: url(imagine.jpg);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(imagine.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.hero-section h1{
+    font-size: 90px;
+    margin-bottom: 20px;
+}
+
+.btn-rezerva{
+    padding: 20px 30px;
+    border-style: none;
+    border-radius: 30px;
+    background-color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: 0.5s;
+}
+.btn-rezerva:hover{
+    background-color: #d4af37;
+}
+
+.meniu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+.Paste-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #000000;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d4af37;
+    transition: transform 0.3s ease;
+}
+.Paste-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card-info{
+    padding: 20px;
+    text-align: left;
+    flex-grow: 1;
+}
+.pret-paste{
+    display: block;
+    margin-top: 15px;
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.Paste-card:hover {
+    transform: translateY(-10px); 
+}
+.Desert-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: black;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d4af37;
+    transition: transform 0.3s ease;
+}
+.Desert-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.pret-desert{
+    display: block;
+    margin-top: 15px;
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.Desert-card:hover{
+    transform: translateY(-10px);
+}
+.Bauturi-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: black;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d4af37;
+    transition: transform 0.3s ease;
+}
+.Bauturi-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.pret-bauturi{
+    display:block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #d4af37;
+    font-size: 1.2rem;
+}
+.Bauturi-card:hover{
+    transform: translateY(-10px);
+}
+
+#rezervari{
+    background-color: black;
+    padding: 60px 5%;
+    text-align: center;
+}
+#rezervari h2{
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+.booking-form{
+    max-width: 500px;
+    margin: 0 auto;
+    background: rgb(36, 35, 35);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px #d4af37;
+}
+.form-group{
+    margin-bottom: 20px;
+    text-align: left;
+}
+label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+input, select{
+    width: 100%;
+    padding: 12px;
+    border: 5px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+input:focus{
+    border-color: #d4af37;
+}
+.btn-submit{
+    width: 100%;
+    padding: 15px;
+    background-color: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-submit:hover{
+    background-color: white;
+}
+footer{
+    margin-top: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    /* Header-ul pune logoul și meniul unul sub altul pe mobil */
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Meniul de navigare se centrează */
+    nav ul {
+        gap: 10px;
+    }
+
+    /* Secțiunea Hero ocupă mai puțin spațiu pe mobil */
+    .hero {
+        height: 70vh;
+    }
+
+    /* Cardurile din meniu devin o singură coloană */
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
